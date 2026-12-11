@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sisters Cafe | Good food. Beautiful moments.</title>
+<meta name="description" content="Sisters Cafe – thoughtfully prepared food, delightful drinks and moments worth sharing. View our menu, gallery and reserve a table.">
+<meta property="og:title" content="Sisters Cafe"><meta property="og:description" content="A little place, a lot of love.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a href="#home" class="logo">Sisters <span>Cafe</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  <nav id="links" aria-label="Main">
+    <a href="#home">Home</a><a href="#story">Our Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Visit Us</a>
+    <a href="#menu" class="btn dark mobile-only">Order Now</a>
+  </nav>
+  <a href="#order" class="btn dark desk-only" data-order>Order Now</a>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <div class="bg" data-parallax="0.25" data-img="images/hero.jpg"></div><div class="shade"></div>
+  <div class="hero-in">
+    <p class="label light">Good food. Beautiful moments.</p>
+    <h1>Where Every Moment<br>Feels Like Home.</h1>
+    <p class="brand">Sisters Cafe</p>
+    <p class="lead">Thoughtfully prepared food, delightful drinks, and moments worth sharing. Welcome to your favorite little corner.</p>
+    <div class="row"><a href="#menu" class="btn light">Explore our menu</a><a href="#story" class="btn ghost">Discover our story</a></div>
+  </div>
+  <a href="#story" class="scroll" aria-label="Scroll down"><span></span></a>
+</section>
+
+<section class="sec story" id="story">
+  <div class="wrap two">
+    <div class="photo tall reveal" data-img="images/story.jpg" role="img" aria-label="A styled table with coffee and pastries at Sisters Cafe"></div>
+    <div class="txt reveal">
+      <p class="label">A little about us</p>
+      <h2>More Than Just a Cafe. A Place to Belong.</h2>
+      <p>At Sisters Cafe, we believe the best moments in life happen around a table. Inspired by the warmth of togetherness and the joy of good food, we created a space where every guest feels at home.</p>
+      <p>From freshly prepared favorites to refreshing drinks, every detail is thoughtfully crafted to make your visit special.</p>
+      <p><em>Come for the food. Stay for the feeling.</em></p>
+      <p class="sign">With love, Sisters Cafe.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint" id="menu">
+  <div class="wrap">
+    <div class="head reveal"><h2>A Taste of Something Special</h2><p>Made with care. Served with love.</p></div>
+    <div class="tabs" role="tablist" aria-label="Menu categories" id="tabs"></div>
+    <div class="grid" id="menuGrid" aria-live="polite"></div>
+    <p class="center"><button class="btn dark" id="moreBtn">View full menu</button></p>
+    <p class="legend"><span class="dot veg"></span> Vegetarian <span class="dot non"></span> Non-vegetarian</p>
+  </div>
+</section>
+
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="head reveal"><h2>Little Moments. Lovely Memories.</h2><p>A glimpse into the world of Sisters Cafe.</p></div>
+    <div class="masonry" id="masonry"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="bg" data-parallax="0.2" data-img="images/statement.jpg"></div><div class="shade"></div>
+  <div class="band-in reveal"><h2>Good food brings us together.</h2><p>Every cup, every plate, every little detail — made to make you feel special.</p></div>
+</section>
+
+<section class="sec" id="visit">
+  <div class="wrap">
+    <div class="head reveal"><h2>We'd Love to Welcome You.</h2><p>Drop in, or tell us when you're coming and we'll save a table.</p></div>
+    <div class="two visit">
+      <div class="info reveal">
+        <dl>
+          <dt>Address</dt><dd id="addr"></dd>
+          <dt>Phone</dt><dd><a id="phone" href="#"></a></dd>
+          <dt>Opening hours</dt><dd id="hours"></dd>
+          <dt>Instagram</dt><dd><a id="insta" target="_blank" rel="noopener"></a></dd>
+        </dl>
+        <div class="row"><a class="btn dark" id="dir" target="_blank" rel="noopener">Get directions</a><a class="btn line" id="order" data-order href="#">Order online</a></div>
+        <div class="map"><iframe id="map" title="Map showing Sisters Cafe" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div>
+      <form class="form reveal" id="form" novalidate>
+        <h3>Reserve a table</h3>
+        <label>Name<input name="name" required autocomplete="name"><small></small></label>
+        <label>Phone number<input name="phone" type="tel" required autocomplete="tel" inputmode="tel"><small></small></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"><small></small></label>
+        <div class="pair">
+          <label>Guests<input name="guests" type="number" min="1" max="20" value="2" required><small></small></label>
+          <label>Preferred date<input name="date" type="date" required><small></small></label>
+        </div>
+        <label>Message<textarea name="message" rows="3" placeholder="Birthday, allergies, seating wishes…"></textarea></label>
+        <button class="btn dark" type="submit">Send reservation request</button>
+        <p class="ok" id="ok" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a href="#home" class="logo">Sisters <span>Cafe</span></a><p>Good food. Great company. Beautiful memories.</p></div>
+    <nav aria-label="Footer"><a href="#home">Home</a><a href="#story">About</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Contact</a></nav>
+    <div class="soc"><a id="fInsta" target="_blank" rel="noopener">Instagram</a><a id="fFb" target="_blank" rel="noopener">Facebook</a></div>
+  </div>
+  <p class="copy">Made with love at Sisters Cafe. &copy; <span id="yr"></span> Sisters Cafe. All rights reserved.</p>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
